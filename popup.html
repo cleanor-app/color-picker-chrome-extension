@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Color Picker</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="head">
+      <span class="brand">Cleanor</span>
+      <span class="sub">Color Picker</span>
+    </header>
+
+    <main class="body">
+      <button class="cap primary" data-act="pick" type="button">
+        <span class="cap-title">Pick a colour</span>
+        <span class="cap-note">Magnified. Click to take it, Esc to cancel.</span>
+      </button>
+      <button class="cap" data-act="palette" type="button">
+        <span class="cap-title">Get this page's palette</span>
+        <span class="cap-note">The eight colours the page is actually made of</span>
+      </button>
+
+      <section id="current" class="current" hidden>
+        <div id="swatch" class="swatch"></div>
+        <div class="formats">
+          <button class="fmt" data-copy="hex" type="button"><b>HEX</b><span id="hex"></span></button>
+          <button class="fmt" data-copy="rgb" type="button"><b>RGB</b><span id="rgb"></span></button>
+          <button class="fmt" data-copy="hsl" type="button"><b>HSL</b><span id="hsl"></span></button>
+        </div>
+        <p id="copied" class="copied" hidden>Copied</p>
+      </section>
+
+      <section id="palette-wrap" class="wrap" hidden>
+        <h2>Page palette</h2>
+        <div id="palette" class="chips"></div>
+      </section>
+
+      <section id="history-wrap" class="wrap" hidden>
+        <h2>Recent</h2>
+        <div id="history" class="chips"></div>
+      </section>
+
+      <p class="privacy">Colours are read from your screen, on your device. Nothing is uploaded.</p>
+    </main>
+
+    <footer class="foot">
+      <a id="site" href="#" target="_blank" rel="noopener">Contrast checker &amp; palette tools &rarr;</a>
+    </footer>
+
+    <script src="popup.js" type="module"></script>
+  </body>
+</html>
