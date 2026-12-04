@@ -1,0 +1,6 @@
+Chrome Web Store
+================
+Name:   Color Picker & Eyedropper: Pick Colors From Any Page
+ID:     agomkhgloncecikidoalinbbopfamaki
+URL:    https://chromewebstore.google.com/detail/agomkhgloncecikidoalinbbopfamaki
+Status: Pending review (submitted 2026-07-15)

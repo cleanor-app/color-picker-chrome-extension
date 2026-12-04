@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><link rel="stylesheet" href="shared.css"></head>
+<body>
+<div class="stage">
+  <div class="left">
+    <span class="eyebrow">Cleanor · Color Picker</span>
+    <h1>Pick any colour,<br>magnified</h1>
+    <p class="lede">A loupe shows the exact pixel you are about to take. Click to keep it, Esc to cancel.</p>
+    <div class="dots"><i class="on"></i><i></i><i></i><i></i></div>
+  </div>
+
+  <div class="right">
+    <!-- scene: the page you are picking a colour from -->
+    <div class="scene" style="left:36px; top:150px; width:560px; height:372px;">
+      <div class="scene-bar"><span class="tl r"></span><span class="tl y"></span><span class="tl g"></span>
+        <span class="addr">📷 photos.example.com/sunset</span></div>
+      <div class="ph ph--sunset">
+        <span class="ph-tag">🖼️ placeholder — drop your photo or meme in Claude Design</span>
+        <!-- the loupe, zoomed on a pixel -->
+        <div class="loupe" style="left:150px; top:120px; background:linear-gradient(135deg,#ff8a4c,#e4572e);">
+          <div class="grid"></div><div class="cross"></div>
+        </div>
+        <div class="loupe-chip" style="left:196px; top:256px;">#E4572E</div>
+      </div>
+    </div>
+
+    <!-- the extension popup, in a filled state -->
+    <div class="popup" style="right:34px; bottom:96px;">
+      <div class="head"><span class="brand">Cleanor</span><span class="sub">Color Picker</span></div>
+      <div class="pbody">
+        <div class="cap primary"><span class="cap-title">Pick a colour</span>
+          <span class="cap-note">Magnified. Click to take it, Esc to cancel.</span></div>
+        <div class="current">
+          <div class="swatch" style="background:#e4572e;"></div>
+          <div class="formats">
+            <div class="fmt hot"><b>HEX</b><span>#E4572E</span></div>
+            <div class="fmt"><b>RGB</b><span>rgb(228, 87, 46)</span></div>
+            <div class="fmt"><b>HSL</b><span>hsl(13, 78%, 54%)</span></div>
+          </div>
+          <p class="copied">Copied ✓</p>
+        </div>
+      </div>
+      <div class="foot"><a>Contrast checker &amp; palette tools →</a></div>
+    </div>
+  </div>
+
+  <div class="wordmark">cleanor.app</div>
+</div>
+</body></html>

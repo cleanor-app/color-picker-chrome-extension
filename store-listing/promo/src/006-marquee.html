@@ -1,0 +1,50 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.stage{position:relative;overflow:hidden;color:#141a2b;
+  background:radial-gradient(700px 480px at 8% -20%,rgba(69,118,253,.16),transparent 60%),
+             radial-gradient(620px 460px at 112% 130%,rgba(233,155,90,.18),transparent 62%),
+             linear-gradient(135deg,#eef2ff 0%,#f2f0fb 34%,#f7f0e7 100%)}
+.eyebrow{font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#4576fd}
+h1{font-weight:800;letter-spacing:-.02em;line-height:1.02;color:#141a2b}
+.tag{color:rgba(20,26,43,.66);font-weight:450}
+.pill{display:inline-flex;align-items:center;gap:7px;background:rgba(20,26,43,.06);
+  border-radius:999px;font-weight:650;color:rgba(20,26,43,.7)}
+.ico{border-radius:22%;box-shadow:0 20px 44px -12px rgba(20,40,100,.42)}
+.wordmark{position:absolute;font-weight:700;color:rgba(20,26,43,.4)}
+
+/* ---- Small 440x280 ---- */
+.stage.small{width:440px;height:280px;padding:30px 32px;display:flex;flex-direction:column;justify-content:space-between}
+.small .top{display:flex;align-items:center;gap:14px}
+.small .ico{width:60px;height:60px}
+.small .eyebrow{font-size:12px}
+.small h1{font-size:31px;margin-top:2px}
+.small .tag{font-size:14px;line-height:1.4;margin-top:10px;max-width:380px}
+.small .pill{font-size:11.5px;padding:6px 11px}
+
+/* ---- Marquee 1400x560 ---- */
+.stage.marquee{width:1400px;height:560px}
+.marquee .left{position:absolute;left:96px;top:0;height:100%;width:820px;display:flex;flex-direction:column;justify-content:center;gap:22px}
+.marquee .eyebrow{font-size:19px}
+.marquee h1{font-size:82px}
+.marquee .tag{font-size:29px;line-height:1.4;max-width:720px}
+.marquee .pills{display:flex;gap:12px;margin-top:6px}
+.marquee .pill{font-size:17px;padding:11px 18px}
+.marquee .panel{position:absolute;right:0;top:0;width:430px;height:100%;
+  background:linear-gradient(150deg,#5c86ff 0%,#3c67e8 100%);
+  display:flex;align-items:center;justify-content:center}
+.marquee .panel::before{content:'';position:absolute;width:520px;height:520px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.16),transparent 62%)}
+.marquee .panel .ico{width:236px;height:236px;position:relative;box-shadow:0 34px 80px -20px rgba(6,16,50,.55)}
+.marquee .wordmark{left:96px;bottom:40px;font-size:20px}
+</style></head>
+<body><div class="stage marquee">
+  <div class="left">
+    <span class="eyebrow">Cleanor</span>
+    <h1>Color Picker & Eyedropper</h1>
+    <p class="tag">Pick any colour, magnified. HEX · RGB · HSL, one click.</p>
+    <div class="pills"><span class="pill">Free</span><span class="pill">No account</span><span class="pill">On your device</span></div>
+  </div>
+  <div class="panel"><img class="ico" src="file:///Users/igorshenshin/Developer/Web/Chrome/006-color-picker/icons/icon-128.png"></div>
+  <div class="wordmark">cleanor.app</div>
+</div></body></html>
